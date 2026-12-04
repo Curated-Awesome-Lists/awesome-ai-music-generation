@@ -144,6 +144,7 @@ This list aims to be a comprehensive hub for enthusiasts, researchers, and profe
 - [webtoolz AI Music Studio](https://webtoolz.dev/music/studio): Free browser-based AI music generator. Create full songs with lyrics from text prompts, no signup required.
 - [Claude AI Music Skills](https://github.com/bitwize-music-studio/claude-ai-music-skills): Claude Code plugin for full-lifecycle AI music album production — lyrics, Suno style prompts, per-stem mixing, mastering, and release distribution.
 - [AudioCraft](https://audiocraft.app/) - Browser-based AI stem splitter for separating songs into vocals, drums, bass, and other instruments.
+- [Sona](https://sona.audio): AI audio plugin (VST3, Audio Unit and desktop app for Mac and Windows) with about 80 commercial-use models: songs, instrumentals and loops, sound effects and voice, plus editing your own audio (replace a part, extend, split stems, clean up). Files are named for your library and dragged into the DAW. Free tokens to start.
 
 ## Conferences & Events
 
