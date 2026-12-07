@@ -144,6 +144,7 @@ This list aims to be a comprehensive hub for enthusiasts, researchers, and profe
 - [webtoolz AI Music Studio](https://webtoolz.dev/music/studio): Free browser-based AI music generator. Create full songs with lyrics from text prompts, no signup required.
 - [Claude AI Music Skills](https://github.com/bitwize-music-studio/claude-ai-music-skills): Claude Code plugin for full-lifecycle AI music album production — lyrics, Suno style prompts, per-stem mixing, mastering, and release distribution.
 - [AudioCraft](https://audiocraft.app/) - Browser-based AI stem splitter for separating songs into vocals, drums, bass, and other instruments.
+- [Song Maker Online](https://songmakeronline.com): Browser-based AI song generator and audio studio (SongMaker V6/V7) with lyrics-to-song, Use My Voice cloning, open MP3/WAV/12-stem/MIDI downloads, 25+ local zero-upload browser audio tools, $9.90 non-expiring commercial packs, and a 1-click OAuth 2.1 Remote MCP server.
 
 ## Conferences & Events
 
