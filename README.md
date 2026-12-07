@@ -144,6 +144,7 @@ This list aims to be a comprehensive hub for enthusiasts, researchers, and profe
 - [webtoolz AI Music Studio](https://webtoolz.dev/music/studio): Free browser-based AI music generator. Create full songs with lyrics from text prompts, no signup required.
 - [Claude AI Music Skills](https://github.com/bitwize-music-studio/claude-ai-music-skills): Claude Code plugin for full-lifecycle AI music album production — lyrics, Suno style prompts, per-stem mixing, mastering, and release distribution.
 - [AudioCraft](https://audiocraft.app/) - Browser-based AI stem splitter for separating songs into vocals, drums, bass, and other instruments.
+- [music2prompt](https://music2prompt.app/): Upload a reference track (MP3, WAV or M4A) and get a Suno v6 Styles prompt describing it (genre, BPM, instruments, vocals, production and the vocal's language) together with a matching Exclude Styles list. The first analysis is free after sign-in; after that, one-time credit packs start at $4.99 with no subscription. The free Prompt Doctor rewrites an existing prompt for v6.
 
 ## Conferences & Events
 
