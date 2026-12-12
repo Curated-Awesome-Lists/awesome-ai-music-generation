@@ -144,6 +144,7 @@ This list aims to be a comprehensive hub for enthusiasts, researchers, and profe
 - [webtoolz AI Music Studio](https://webtoolz.dev/music/studio): Free browser-based AI music generator. Create full songs with lyrics from text prompts, no signup required.
 - [Claude AI Music Skills](https://github.com/bitwize-music-studio/claude-ai-music-skills): Claude Code plugin for full-lifecycle AI music album production — lyrics, Suno style prompts, per-stem mixing, mastering, and release distribution.
 - [AudioCraft](https://audiocraft.app/) - Browser-based AI stem splitter for separating songs into vocals, drums, bass, and other instruments.
+- [Echoteka](https://echoteka.ai/?ref=gh-awesome-aimusicgen): Online mastering for AI-generated songs (Suno and others) and home recordings. Masters to streaming loudness with a true-peak ceiling, reduces generator artifacts and returns a measured before/after report. One free master a day with no account; paid credits from $3, no subscription.
 
 ## Conferences & Events
 
