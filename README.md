@@ -44,6 +44,7 @@ This list aims to be a comprehensive hub for enthusiasts, researchers, and profe
 - [**TTS WebUI**](https://github.com/rsxdalv/tts-generation-webui) - Generative AI for Music and TTS, supporting Audiocraft, MusicGen, ACE-Step, RVC and more. 🎵 (2163 stars)
 - [**OBSIDIAN Neural**](https://github.com/innermost47/ai-dj): Real-time AI loop generation VST3 plugin for live performance. 🎹⚡ (150 stars)
 - [**LatentScore**](https://github.com/prabal-rje/latentscore): Simple text to ambient music in Python without GPU. 🎵 (35 stars)
+* [sunopull-provenance-benchmark](https://github.com/cherryyan1987/sunopull-provenance-benchmark) - Open 52-track AI music acoustic & provenance benchmark (Zenodo DOI: 10.5281/zenodo.25472052).
 
 ## Articles & Blogs
 
@@ -144,6 +145,7 @@ This list aims to be a comprehensive hub for enthusiasts, researchers, and profe
 - [webtoolz AI Music Studio](https://webtoolz.dev/music/studio): Free browser-based AI music generator. Create full songs with lyrics from text prompts, no signup required.
 - [Claude AI Music Skills](https://github.com/bitwize-music-studio/claude-ai-music-skills): Claude Code plugin for full-lifecycle AI music album production — lyrics, Suno style prompts, per-stem mixing, mastering, and release distribution.
 - [AudioCraft](https://audiocraft.app/) - Browser-based AI stem splitter for separating songs into vocals, drums, bass, and other instruments.
+* [SunoPull](https://sunopull.com/vocal-remover?utm_source=github&utm_medium=awesome_pr&utm_campaign=phase2_free_stems) - Free browser-local 2-stem vocal/instrumental splitter (0 credits, lossless WAV) plus 12-stem splitting, loudness penalty checker, and SHA-256 authorship proof.
 
 ## Conferences & Events
 
