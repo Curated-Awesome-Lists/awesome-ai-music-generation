@@ -21,6 +21,8 @@ This list aims to be a comprehensive hub for enthusiasts, researchers, and profe
 
 ## GitHub projects
 
+- [ReelCue](https://github.com/bmz404/ReelCue): Frame-locked AI agent video scoring engine & local multitrack workstation that orchestrates real CC0 studio samples by code into clean native stems with dialogue ducking and local MCP (`npx reelcue-bridge`). [Interactive Demo](https://reelcue.cashcash.dev/) 🎬🎵
+
 - [Magenta](https://github.com/magenta/magenta): Music and Art Generation with Machine Intelligence 🎵🖌️ (18712 stars)
 - [Audiocraft](https://github.com/facebookresearch/audiocraft): A library for audio processing and generation with deep learning, including MusicGen, a controllable music generation LM with textual and melodic conditioning 🎧 (17044 stars)
 - [Muzic](https://github.com/microsoft/muzic): Music Understanding and Generation with Artificial Intelligence 🎶 (3765 stars)
