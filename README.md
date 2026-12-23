@@ -44,6 +44,7 @@ This list aims to be a comprehensive hub for enthusiasts, researchers, and profe
 - [**TTS WebUI**](https://github.com/rsxdalv/tts-generation-webui) - Generative AI for Music and TTS, supporting Audiocraft, MusicGen, ACE-Step, RVC and more. 🎵 (2163 stars)
 - [**OBSIDIAN Neural**](https://github.com/innermost47/ai-dj): Real-time AI loop generation VST3 plugin for live performance. 🎹⚡ (150 stars)
 - [**LatentScore**](https://github.com/prabal-rje/latentscore): Simple text to ambient music in Python without GPU. 🎵 (35 stars)
+- [**Alunan**](https://github.com/skipday-io/yue2-npu-android-alunan): On-device Android text-to-music studio and GGML/`llama.cpp` inference engine running YuE2-3B end-to-end on Qualcomm Hexagon NPU (plus Vulkan GPU and ARM64 CPU) to generate 48 kHz stereo songs up to 4 minutes long. 🎵📱
 
 ## Articles & Blogs
 
