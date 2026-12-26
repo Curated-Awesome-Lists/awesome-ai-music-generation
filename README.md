@@ -144,6 +144,7 @@ This list aims to be a comprehensive hub for enthusiasts, researchers, and profe
 - [webtoolz AI Music Studio](https://webtoolz.dev/music/studio): Free browser-based AI music generator. Create full songs with lyrics from text prompts, no signup required.
 - [Claude AI Music Skills](https://github.com/bitwize-music-studio/claude-ai-music-skills): Claude Code plugin for full-lifecycle AI music album production — lyrics, Suno style prompts, per-stem mixing, mastering, and release distribution.
 - [AudioCraft](https://audiocraft.app/) - Browser-based AI stem splitter for separating songs into vocals, drums, bass, and other instruments.
+- [Chroma Audio MCP](https://github.com/haidood/chroma-audio-mcp): MIT-licensed Model Context Protocol server and public read-only remote endpoint for AI coding assistants working with audio production, 5 permanently free Win64 and macOS VST3/AU plugins, and the zero-signup browser beatmaker Chroma Pocket.
 
 ## Conferences & Events
 
