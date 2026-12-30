@@ -44,6 +44,7 @@ This list aims to be a comprehensive hub for enthusiasts, researchers, and profe
 - [**TTS WebUI**](https://github.com/rsxdalv/tts-generation-webui) - Generative AI for Music and TTS, supporting Audiocraft, MusicGen, ACE-Step, RVC and more. 🎵 (2163 stars)
 - [**OBSIDIAN Neural**](https://github.com/innermost47/ai-dj): Real-time AI loop generation VST3 plugin for live performance. 🎹⚡ (150 stars)
 - [**LatentScore**](https://github.com/prabal-rje/latentscore): Simple text to ambient music in Python without GPU. 🎵 (35 stars)
+- [ai-audio-provenance-benchmark-2026](https://github.com/VoxErase/ai-audio-provenance-benchmark-2026): Zero-dependency Python 3.8+ container/acoustic provenance inspector (MIT) and 120-clip AI music & microphone false-positive dataset (CC-BY-4.0)
 
 ## Articles & Blogs
 
